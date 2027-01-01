@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/FileLab.Engine/FileLab.Engine.csproj" />
+  <Project Path="src/FileLab/FileLab.csproj" />
+  <Project Path="tests/FileLab.Tests/FileLab.Tests.csproj" />
+</Solution>
