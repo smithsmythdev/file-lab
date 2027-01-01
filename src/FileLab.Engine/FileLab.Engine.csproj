@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="FileLab.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="7z.Libs" Version="26.6.0" GeneratePathProperty="true" />
+    <PackageReference Include="Squid-Box.SevenZipSharp" Version="1.6.2.24" />
+  </ItemGroup>
+
+  <!-- 7-Zip's own library: a separate file beside the program, which anyone can replace. -->
+  <ItemGroup>
+    <None Include="$(Pkg7z_Libs)\bin\x64\7z.dll" Link="x64\7z.dll" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+
+</Project>
